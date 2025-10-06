@@ -1,0 +1,6 @@
+[
+  { "type": "Car", "brand": "Maruti", "model": "Swift", "year": 2020, "variant": "VXi", "price": 420000 },
+  { "type": "Car", "brand": "Maruti", "model": "Swift", "year": 2021, "variant": "ZXi", "price": 480000 },
+  { "type": "Bike", "brand": "Hero", "model": "Splendor", "year": 2019, "variant": "Plus", "price": 45000 },
+  { "type": "Bike", "brand": "Honda", "model": "Shine", "year": 2020, "variant": "Drum", "price": 55000 }
+]
